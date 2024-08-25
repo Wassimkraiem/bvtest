@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask
 from sev.dynamodb import initialize_dynamodb
 from sev.dynamodb import list_dynamodb_tables
